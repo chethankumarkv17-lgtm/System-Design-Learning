@@ -1,1 +1,166 @@
 # System-Design-Learning
+# System Design Learning 🚀
+
+A structured journey to learn System Design from beginner to advanced level through concepts, practical examples, architecture diagrams, quizzes, and real-world projects.
+
+## 🎯 Learning Goals
+
+- Understand how real-world software systems work.
+- Learn scalable and distributed system architecture.
+- Understand databases, networking, caching, and load balancing.
+- Design applications capable of handling millions of users.
+- Develop practical system design skills.
+
+## 📚 Complete Learning Roadmap
+
+### Phase 1 – System Design Fundamentals
+- [ ] What is System Design?
+- [ ] Why do we need System Design?
+- [ ] Client-Server Architecture
+- [ ] How the Internet Works
+- [ ] IP Address and DNS
+- [ ] HTTP and HTTPS
+- [ ] Request and Response
+- [ ] APIs and REST APIs
+- [ ] Monolithic Architecture
+- [ ] Microservices Architecture
+
+### Phase 2 – Requirements and Design Principles
+- [ ] Functional Requirements
+- [ ] Non-Functional Requirements
+- [ ] Scalability
+- [ ] Availability
+- [ ] Reliability
+- [ ] Maintainability
+- [ ] Performance and Latency
+- [ ] Throughput
+- [ ] Fault Tolerance
+- [ ] Single Point of Failure
+
+### Phase 3 – Database Design
+- [ ] What is a Database?
+- [ ] SQL vs NoSQL
+- [ ] Relational Database
+- [ ] Database Schema Design
+- [ ] Primary and Foreign Keys
+- [ ] Database Indexing
+- [ ] Database Normalization
+- [ ] Denormalization
+- [ ] Database Replication
+- [ ] Database Sharding
+- [ ] ACID Properties
+- [ ] Transactions
+
+### Phase 4 – Networking and Communication
+- [ ] TCP vs UDP
+- [ ] WebSockets
+- [ ] Polling and Long Polling
+- [ ] REST vs GraphQL
+- [ ] gRPC
+- [ ] API Gateway
+- [ ] Reverse Proxy
+- [ ] CDN
+- [ ] SSL/TLS
+- [ ] DNS Resolution
+
+### Phase 5 – Scaling and Performance
+- [ ] Vertical Scaling
+- [ ] Horizontal Scaling
+- [ ] Load Balancing
+- [ ] Caching
+- [ ] Redis
+- [ ] Cache Strategies
+- [ ] Cache Invalidation
+- [ ] Rate Limiting
+- [ ] Message Queues
+- [ ] Event-Driven Architecture
+- [ ] Asynchronous Processing
+- [ ] Backpressure
+
+### Phase 6 – Distributed Systems
+- [ ] Distributed Systems Fundamentals
+- [ ] CAP Theorem
+- [ ] Consistency Models
+- [ ] Strong vs Eventual Consistency
+- [ ] Distributed Transactions
+- [ ] Two-Phase Commit
+- [ ] Consensus Algorithms
+- [ ] Leader and Follower
+- [ ] Eventual Consistency
+- [ ] Idempotency
+- [ ] Distributed Locking
+- [ ] Data Partitioning
+
+### Phase 7 – Security and Reliability
+- [ ] Authentication
+- [ ] Authorization
+- [ ] JWT
+- [ ] OAuth 2.0
+- [ ] Encryption
+- [ ] SQL Injection
+- [ ] DDoS Protection
+- [ ] Logging
+- [ ] Monitoring
+- [ ] Metrics and Alerting
+- [ ] Disaster Recovery
+- [ ] Backup and Recovery
+
+## 🏗️ Phase 8 – Real-World Projects
+
+- [ ] URL Shortener
+- [ ] WhatsApp System Design
+- [ ] Instagram System Design
+- [ ] YouTube System Design
+- [ ] Netflix System Design
+- [ ] Amazon System Design
+
+## 📂 Repository Structure
+
+```text
+System-Design-Learning/
+├── README.md
+├── notes/
+│   ├── phase-1-fundamentals/
+│   ├── phase-2-requirements/
+│   ├── phase-3-databases/
+│   ├── phase-4-networking/
+│   ├── phase-5-scaling/
+│   ├── phase-6-distributed-systems/
+│   └── phase-7-security/
+├── diagrams/
+└── case-studies/
+    ├── url-shortener/
+    ├── whatsapp/
+    ├── instagram/
+    ├── youtube/
+    ├── netflix/
+    └── amazon/
+```
+
+## 📖 Learning Method
+
+Each topic will follow this learning process:
+
+1. Concept explanation
+2. Real-world examples
+3. Architecture diagrams
+4. Practical applications
+5. Five-question knowledge quiz
+6. Review and correction
+
+## 📈 Progress
+
+- Phase 1: Not Started
+- Phase 2: Not Started
+- Phase 3: Not Started
+- Phase 4: Not Started
+- Phase 5: Not Started
+- Phase 6: Not Started
+- Phase 7: Not Started
+- Phase 8: Not Started
+
+---
+
+**Learning approach:** Understand → Practice → Quiz → Build
+
+*This repository documents my journey from System Design fundamentals to real-world scalable architecture.*
