@@ -14,11 +14,11 @@ A structured journey to learn System Design from beginner to advanced level thro
 ## 📚 Complete Learning Roadmap
 
 ### Phase 1 – System Design Fundamentals
-- [ ] What is System Design?
-- [ ] Why do we need System Design?
-- [ ] Client-Server Architecture
-- [ ] How the Internet Works
-- [ ] IP Address and DNS
+- [x] What is System Design?
+- [x] Why do we need System Design?
+- [x] Client-Server Architecture
+- [x] How the Internet Works
+- [x] IP Address and DNS
 - [ ] HTTP and HTTPS
 - [ ] Request and Response
 - [ ] APIs and REST APIs
