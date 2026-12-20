@@ -19,9 +19,9 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Client-Server Architecture
 - [x] How the Internet Works
 - [x] IP Address and DNS
-- [ ] HTTP and HTTPS
-- [ ] Request and Response
-- [ ] APIs and REST APIs
+- [x] HTTP and HTTPS
+- [x] Request and Response
+- [x] APIs and REST APIs
 - [ ] Monolithic Architecture
 - [ ] Microservices Architecture
 
