@@ -13,7 +13,10 @@ A structured journey to learn System Design from beginner to advanced level thro
 
 ## 📚 Complete Learning Roadmap
 
-### Phase 1 – System Design Fundamentals
+## Learning Progress
+
+### Phase 1: System Design Fundamentals — COMPLETED
+
 - [x] What is System Design?
 - [x] Why do we need System Design?
 - [x] Client-Server Architecture
@@ -25,8 +28,9 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Monolithic Architecture
 - [x] Microservices Architecture
 
-### Phase 2 – Requirements and Design Principles
-- [ ] Functional Requirements
+### Phase 2: Requirements and Design Principles — IN PROGRESS
+
+- [x] Functional Requirements
 - [ ] Non-Functional Requirements
 - [ ] Scalability
 - [ ] Availability
