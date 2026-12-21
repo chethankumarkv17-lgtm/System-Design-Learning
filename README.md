@@ -22,8 +22,8 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] HTTP and HTTPS
 - [x] Request and Response
 - [x] APIs and REST APIs
-- [ ] Monolithic Architecture
-- [ ] Microservices Architecture
+- [x] Monolithic Architecture
+- [x] Microservices Architecture
 
 ### Phase 2 – Requirements and Design Principles
 - [ ] Functional Requirements
