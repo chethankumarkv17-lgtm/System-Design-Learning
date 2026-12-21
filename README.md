@@ -31,7 +31,7 @@ A structured journey to learn System Design from beginner to advanced level thro
 ### Phase 2: Requirements and Design Principles — IN PROGRESS
 
 - [x] Functional Requirements
-- [ ] Non-Functional Requirements
+- [x] Non-Functional Requirements
 - [ ] Scalability
 - [ ] Availability
 - [ ] Reliability
