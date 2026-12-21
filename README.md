@@ -154,7 +154,7 @@ Each topic will follow this learning process:
 
 ## 📈 Progress
 
-- Phase 1: Not Started
+- Phase 1: completed
 - Phase 2: Not Started
 - Phase 3: Not Started
 - Phase 4: Not Started
