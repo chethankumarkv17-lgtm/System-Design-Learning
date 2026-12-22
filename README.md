@@ -32,10 +32,10 @@ A structured journey to learn System Design from beginner to advanced level thro
 
 - [x] Functional Requirements
 - [x] Non-Functional Requirements
-- [ ] Scalability
-- [ ] Availability
-- [ ] Reliability
-- [ ] Maintainability
+- [x] Scalability
+- [x] Availability
+- [x] Reliability
+- [x] Maintainability
 - [ ] Performance and Latency
 - [ ] Throughput
 - [ ] Fault Tolerance
