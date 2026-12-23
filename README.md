@@ -28,7 +28,7 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Monolithic Architecture
 - [x] Microservices Architecture
 
-### Phase 2: Requirements and Design Principles — IN PROGRESS
+### Phase 2: Requirements and Design Principles — COMPLETED
 
 - [x] Functional Requirements
 - [x] Non-Functional Requirements
@@ -36,12 +36,12 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Availability
 - [x] Reliability
 - [x] Maintainability
-- [ ] Performance and Latency
-- [ ] Throughput
-- [ ] Fault Tolerance
-- [ ] Single Point of Failure
+- [x] Performance and Latency
+- [x] Throughput
+- [x] Fault Tolerance
+- [x] Single Point of Failure
 
-### Phase 3 – Database Design
+### Phase 3 – Database Design - IN PROGRESS
 - [ ] What is a Database?
 - [ ] SQL vs NoSQL
 - [ ] Relational Database
