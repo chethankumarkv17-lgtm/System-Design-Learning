@@ -42,7 +42,7 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Single Point of Failure
 
 ### Phase 3 – Database Design - IN PROGRESS
-- [ ] What is a Database?
+- [x] What is a Database?
 - [ ] SQL vs NoSQL
 - [ ] Relational Database
 - [ ] Database Schema Design
