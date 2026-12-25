@@ -44,8 +44,8 @@ A structured journey to learn System Design from beginner to advanced level thro
 ### Phase 3 – Database Design - IN PROGRESS
 - [x] What is a Database?
 - [x] SQL vs NoSQL
-- [ ] Relational Database
-- [ ] Database Schema Design
+- [x] Relational Database
+- [x] Database Schema Design
 - [ ] Primary and Foreign Keys
 - [ ] Database Indexing
 - [ ] Database Normalization
