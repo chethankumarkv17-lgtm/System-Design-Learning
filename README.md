@@ -46,7 +46,7 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] SQL vs NoSQL
 - [x] Relational Database
 - [x] Database Schema Design
-- [ ] Primary and Foreign Keys
+- [x] Primary and Foreign Keys
 - [ ] Database Indexing
 - [ ] Database Normalization
 - [ ] Denormalization
