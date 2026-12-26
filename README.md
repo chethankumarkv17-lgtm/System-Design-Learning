@@ -47,8 +47,8 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Relational Database
 - [x] Database Schema Design
 - [x] Primary and Foreign Keys
-- [ ] Database Indexing
-- [ ] Database Normalization
+- [x] Database Indexing
+- [x] Database Normalization
 - [ ] Denormalization
 - [ ] Database Replication
 - [ ] Database Sharding
