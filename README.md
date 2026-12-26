@@ -41,7 +41,7 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Fault Tolerance
 - [x] Single Point of Failure
 
-### Phase 3 – Database Design - IN PROGRESS
+### Phase 3 – Database Design - COMPLETED
 - [x] What is a Database?
 - [x] SQL vs NoSQL
 - [x] Relational Database
@@ -52,10 +52,10 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Denormalization
 - [x] Database Replication
 - [x] Database Sharding
-- [ ] ACID Properties
-- [ ] Transactions
+- [x] ACID Properties
+- [x] Transactions
 
-### Phase 4 – Networking and Communication
+### Phase 4 – Networking and Communication - IN PROGRESS
 - [ ] TCP vs UDP
 - [ ] WebSockets
 - [ ] Polling and Long Polling
