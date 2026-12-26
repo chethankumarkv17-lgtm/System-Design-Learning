@@ -49,9 +49,9 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Primary and Foreign Keys
 - [x] Database Indexing
 - [x] Database Normalization
-- [ ] Denormalization
-- [ ] Database Replication
-- [ ] Database Sharding
+- [x] Denormalization
+- [x] Database Replication
+- [x] Database Sharding
 - [ ] ACID Properties
 - [ ] Transactions
 
