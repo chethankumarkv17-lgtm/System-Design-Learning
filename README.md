@@ -56,8 +56,8 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] Transactions
 
 ### Phase 4 – Networking and Communication - IN PROGRESS
-- [ ] TCP vs UDP
-- [ ] WebSockets
+- [x] TCP vs UDP
+- [x] WebSockets
 - [ ] Polling and Long Polling
 - [ ] REST vs GraphQL
 - [ ] gRPC
