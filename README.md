@@ -59,7 +59,7 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] TCP vs UDP
 - [x] WebSockets
 - [x] Polling and Long Polling
-- [ ] REST vs GraphQL
+- [x] REST vs GraphQL
 - [ ] gRPC
 - [ ] API Gateway
 - [ ] Reverse Proxy
