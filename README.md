@@ -55,19 +55,19 @@ A structured journey to learn System Design from beginner to advanced level thro
 - [x] ACID Properties
 - [x] Transactions
 
-### Phase 4 – Networking and Communication - IN PROGRESS
+### Phase 4 – Networking and Communication - COMPLETED
 - [x] TCP vs UDP
 - [x] WebSockets
 - [x] Polling and Long Polling
 - [x] REST vs GraphQL
-- [ ] gRPC
-- [ ] API Gateway
-- [ ] Reverse Proxy
-- [ ] CDN
-- [ ] SSL/TLS
-- [ ] DNS Resolution
+- [x] gRPC
+- [x] API Gateway
+- [x] Reverse Proxy
+- [x] CDN
+- [x] SSL/TLS
+- [x] DNS Resolution
 
-### Phase 5 – Scaling and Performance
+### Phase 5 – Scaling and Performance - IN PROGRESS
 - [ ] Vertical Scaling
 - [ ] Horizontal Scaling
 - [ ] Load Balancing
